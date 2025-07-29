@@ -59,9 +59,9 @@ CREATECSR C:ST:L:O:OU:CN:E [-I:<option>] [-S:<altname>[,<altname>],...]
 
 Example usage:
 
-createcsr US:"New Jersey":Rockleigh:"My Organization":"My Department":processorhostname.processordomainname:myemail@provider.com -S:DNS:processorhostname.processordomainname,IP:192.168.1.100
+createcsr US:"New Jersey":Rockleigh:"My Organization":"My Department":processorhostname.processordomainname:myemail@provider.com -S:DNS:processorhostname.processordomainname
 
-Notice those details are the subject details for the certificate, similar to what we did with the intermediate/root. Except this time the common name is the hostmain.domainname of the processor/server, or its IP address, and we also specify a subject alternative name (required by browsers) for this request which is just both the hostname.domainname and the IP.
+Notice those details are the subject details for the certificate, similar to what we did with the intermediate/root. Except this time the common name is the hostmain.domainname of the processor/server, or its IP address, and we also specify a subject alternative name (required by browsers) for this request which is just the hostname.domainname (recent 4-series firmware does not allow specifying an IP in the SAN in the `createcsr` command).
 
 Once the command is entered it will generate the CSR in an inaccessible location, move it to a publicly accessible location by running the command:
 
