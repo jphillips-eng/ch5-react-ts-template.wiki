@@ -61,7 +61,7 @@ Example usage:
 
 createcsr US:"New Jersey":Rockleigh:"My Organization":"My Department":processorhostname.processordomainname:myemail@provider.com -S:DNS:processorhostname.processordomainname
 
-Notice those details are the subject details for the certificate, similar to what we did with the intermediate/root. Except this time the common name is the hostmain.domainname of the processor/server, or its IP address, and we also specify a subject alternative name (required by browsers) for this request which is just the hostname.domainname (recent 4-series firmware does not allow specifying an IP in the SAN in the `createcsr` command).
+Notice those details are the subject details for the certificate, similar to what we did with the intermediate/root. Except this time the common name is the hostmain.domainname of the processor/server, or its IP address, and we also specify a subject alternative name (required by browsers) for this request which is just the hostname.domainname (recent 4-series firmware does not allow specifying an IP in the SAN in the `createcsr` command, later on when the csr is signed we will specify the IP in the SAN).
 
 Once the command is entered it will generate the CSR in an inaccessible location, move it to a publicly accessible location by running the command:
 
