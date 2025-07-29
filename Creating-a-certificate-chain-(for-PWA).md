@@ -53,7 +53,7 @@ CREATECSR C:ST:L:O:OU:CN:E [-I:<option>] [-S:<altname>[,<altname>],...]
         where -I: Ignore blank parameters
           <option> is 'true' or 'false'
         where -S: Subject Alternative Name parameter(s)
-          <altname> is a type:value; valid types are 'DNS', 'IP', 'email', 'URI'
+          <altname> is a type:value; the only valid type is 'DNS'
         Values that contain spaces must be enclosed in quotes.`
 ```
 
